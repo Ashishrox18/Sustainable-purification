@@ -85,7 +85,7 @@ function simulateStep(){
 
 
   let msgs = [];
-  if (ph < 6.5) msgs.push('Increase alkalinity ratio: limit fertilizer before irrigation.');
+  if (ph < 6.5) msgs.push('Increase alkalinity ratio: limit fertilizer before crop irrigation.');
   if (ph > 8.2) msgs.push('High pH: check source water mixing or buffer');
   if (tds > 1000) msgs.push('High TDS: dilute water or use it for saturated crops.');
   if (moist < 30) msgs.push('Soil is dry: irrigate 200 to 500 Litres per acre.');
